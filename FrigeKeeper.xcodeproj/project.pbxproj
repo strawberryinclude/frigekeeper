@@ -1,0 +1,593 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2B728D472E7824F100482DE0 /* FrigeKeeperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D462E7824F100482DE0 /* FrigeKeeperApp.swift */; };
+		2B728D492E7824F100482DE0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D482E7824F100482DE0 /* ContentView.swift */; };
+		2B728D4B2E7824F200482DE0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2B728D4A2E7824F200482DE0 /* Assets.xcassets */; };
+		2B728D4E2E7824F200482DE0 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2B728D4D2E7824F200482DE0 /* Preview Assets.xcassets */; };
+		2B728D582E7824F200482DE0 /* FrigeKeeperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D572E7824F200482DE0 /* FrigeKeeperTests.swift */; };
+		2B728D622E7824F200482DE0 /* FrigeKeeperUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D612E7824F200482DE0 /* FrigeKeeperUITests.swift */; };
+		2B728D642E7824F200482DE0 /* FrigeKeeperUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D632E7824F200482DE0 /* FrigeKeeperUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2B728D542E7824F200482DE0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B728D3B2E7824F100482DE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2B728D422E7824F100482DE0;
+			remoteInfo = FrigeKeeper;
+		};
+		2B728D5E2E7824F200482DE0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B728D3B2E7824F100482DE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2B728D422E7824F100482DE0;
+			remoteInfo = FrigeKeeper;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2B728D432E7824F100482DE0 /* FrigeKeeper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FrigeKeeper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B728D462E7824F100482DE0 /* FrigeKeeperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrigeKeeperApp.swift; sourceTree = "<group>"; };
+		2B728D482E7824F100482DE0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2B728D4A2E7824F200482DE0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2B728D4D2E7824F200482DE0 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		2B728D532E7824F200482DE0 /* FrigeKeeperTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FrigeKeeperTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B728D572E7824F200482DE0 /* FrigeKeeperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrigeKeeperTests.swift; sourceTree = "<group>"; };
+		2B728D5D2E7824F200482DE0 /* FrigeKeeperUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FrigeKeeperUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B728D612E7824F200482DE0 /* FrigeKeeperUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrigeKeeperUITests.swift; sourceTree = "<group>"; };
+		2B728D632E7824F200482DE0 /* FrigeKeeperUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrigeKeeperUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2B728D402E7824F100482DE0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B728D502E7824F200482DE0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B728D5A2E7824F200482DE0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B728D3A2E7824F100482DE0 = {
+			isa = PBXGroup;
+			children = (
+				2B728D452E7824F100482DE0 /* FrigeKeeper */,
+				2B728D562E7824F200482DE0 /* FrigeKeeperTests */,
+				2B728D602E7824F200482DE0 /* FrigeKeeperUITests */,
+				2B728D442E7824F100482DE0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2B728D442E7824F100482DE0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2B728D432E7824F100482DE0 /* FrigeKeeper.app */,
+				2B728D532E7824F200482DE0 /* FrigeKeeperTests.xctest */,
+				2B728D5D2E7824F200482DE0 /* FrigeKeeperUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2B728D452E7824F100482DE0 /* FrigeKeeper */ = {
+			isa = PBXGroup;
+			children = (
+				2B728D462E7824F100482DE0 /* FrigeKeeperApp.swift */,
+				2B728D482E7824F100482DE0 /* ContentView.swift */,
+				2B728D4A2E7824F200482DE0 /* Assets.xcassets */,
+				2B728D4C2E7824F200482DE0 /* Preview Content */,
+			);
+			path = FrigeKeeper;
+			sourceTree = "<group>";
+		};
+		2B728D4C2E7824F200482DE0 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				2B728D4D2E7824F200482DE0 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		2B728D562E7824F200482DE0 /* FrigeKeeperTests */ = {
+			isa = PBXGroup;
+			children = (
+				2B728D572E7824F200482DE0 /* FrigeKeeperTests.swift */,
+			);
+			path = FrigeKeeperTests;
+			sourceTree = "<group>";
+		};
+		2B728D602E7824F200482DE0 /* FrigeKeeperUITests */ = {
+			isa = PBXGroup;
+			children = (
+				2B728D612E7824F200482DE0 /* FrigeKeeperUITests.swift */,
+				2B728D632E7824F200482DE0 /* FrigeKeeperUITestsLaunchTests.swift */,
+			);
+			path = FrigeKeeperUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2B728D422E7824F100482DE0 /* FrigeKeeper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B728D672E7824F200482DE0 /* Build configuration list for PBXNativeTarget "FrigeKeeper" */;
+			buildPhases = (
+				2B728D3F2E7824F100482DE0 /* Sources */,
+				2B728D402E7824F100482DE0 /* Frameworks */,
+				2B728D412E7824F100482DE0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FrigeKeeper;
+			productName = FrigeKeeper;
+			productReference = 2B728D432E7824F100482DE0 /* FrigeKeeper.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2B728D522E7824F200482DE0 /* FrigeKeeperTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B728D6A2E7824F200482DE0 /* Build configuration list for PBXNativeTarget "FrigeKeeperTests" */;
+			buildPhases = (
+				2B728D4F2E7824F200482DE0 /* Sources */,
+				2B728D502E7824F200482DE0 /* Frameworks */,
+				2B728D512E7824F200482DE0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2B728D552E7824F200482DE0 /* PBXTargetDependency */,
+			);
+			name = FrigeKeeperTests;
+			productName = FrigeKeeperTests;
+			productReference = 2B728D532E7824F200482DE0 /* FrigeKeeperTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2B728D5C2E7824F200482DE0 /* FrigeKeeperUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B728D6D2E7824F200482DE0 /* Build configuration list for PBXNativeTarget "FrigeKeeperUITests" */;
+			buildPhases = (
+				2B728D592E7824F200482DE0 /* Sources */,
+				2B728D5A2E7824F200482DE0 /* Frameworks */,
+				2B728D5B2E7824F200482DE0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2B728D5F2E7824F200482DE0 /* PBXTargetDependency */,
+			);
+			name = FrigeKeeperUITests;
+			productName = FrigeKeeperUITests;
+			productReference = 2B728D5D2E7824F200482DE0 /* FrigeKeeperUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2B728D3B2E7824F100482DE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					2B728D422E7824F100482DE0 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					2B728D522E7824F200482DE0 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 2B728D422E7824F100482DE0;
+					};
+					2B728D5C2E7824F200482DE0 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 2B728D422E7824F100482DE0;
+					};
+				};
+			};
+			buildConfigurationList = 2B728D3E2E7824F100482DE0 /* Build configuration list for PBXProject "FrigeKeeper" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2B728D3A2E7824F100482DE0;
+			productRefGroup = 2B728D442E7824F100482DE0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2B728D422E7824F100482DE0 /* FrigeKeeper */,
+				2B728D522E7824F200482DE0 /* FrigeKeeperTests */,
+				2B728D5C2E7824F200482DE0 /* FrigeKeeperUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2B728D412E7824F100482DE0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B728D4E2E7824F200482DE0 /* Preview Assets.xcassets in Resources */,
+				2B728D4B2E7824F200482DE0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B728D512E7824F200482DE0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B728D5B2E7824F200482DE0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2B728D3F2E7824F100482DE0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B728D492E7824F100482DE0 /* ContentView.swift in Sources */,
+				2B728D472E7824F100482DE0 /* FrigeKeeperApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B728D4F2E7824F200482DE0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B728D582E7824F200482DE0 /* FrigeKeeperTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B728D592E7824F200482DE0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B728D642E7824F200482DE0 /* FrigeKeeperUITestsLaunchTests.swift in Sources */,
+				2B728D622E7824F200482DE0 /* FrigeKeeperUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2B728D552E7824F200482DE0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2B728D422E7824F100482DE0 /* FrigeKeeper */;
+			targetProxy = 2B728D542E7824F200482DE0 /* PBXContainerItemProxy */;
+		};
+		2B728D5F2E7824F200482DE0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2B728D422E7824F100482DE0 /* FrigeKeeper */;
+			targetProxy = 2B728D5E2E7824F200482DE0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2B728D652E7824F200482DE0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2B728D662E7824F200482DE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2B728D682E7824F200482DE0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FrigeKeeper/Preview Content\"";
+				DEVELOPMENT_TEAM = QB24L3698V;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-6.FrigeKeeper";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2B728D692E7824F200482DE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FrigeKeeper/Preview Content\"";
+				DEVELOPMENT_TEAM = QB24L3698V;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-6.FrigeKeeper";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2B728D6B2E7824F200482DE0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QB24L3698V;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-6.FrigeKeeperTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FrigeKeeper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FrigeKeeper";
+			};
+			name = Debug;
+		};
+		2B728D6C2E7824F200482DE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QB24L3698V;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-6.FrigeKeeperTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FrigeKeeper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FrigeKeeper";
+			};
+			name = Release;
+		};
+		2B728D6E2E7824F200482DE0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QB24L3698V;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-6.FrigeKeeperUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FrigeKeeper;
+			};
+			name = Debug;
+		};
+		2B728D6F2E7824F200482DE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QB24L3698V;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-6.FrigeKeeperUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FrigeKeeper;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2B728D3E2E7824F100482DE0 /* Build configuration list for PBXProject "FrigeKeeper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B728D652E7824F200482DE0 /* Debug */,
+				2B728D662E7824F200482DE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B728D672E7824F200482DE0 /* Build configuration list for PBXNativeTarget "FrigeKeeper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B728D682E7824F200482DE0 /* Debug */,
+				2B728D692E7824F200482DE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B728D6A2E7824F200482DE0 /* Build configuration list for PBXNativeTarget "FrigeKeeperTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B728D6B2E7824F200482DE0 /* Debug */,
+				2B728D6C2E7824F200482DE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B728D6D2E7824F200482DE0 /* Build configuration list for PBXNativeTarget "FrigeKeeperUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B728D6E2E7824F200482DE0 /* Debug */,
+				2B728D6F2E7824F200482DE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2B728D3B2E7824F100482DE0 /* Project object */;
+}
