@@ -9,9 +9,18 @@ import SwiftUI
 
 @main
 struct FrigeKeeperApp: App {
+//    private let authVM = AuthViewModel(service: MockAuthService())
+    @StateObject private var authVM = AuthViewModel(service: MockAuthService())
+//    @StateObject private var inventoryStore = InventoryStore()  
+//    @StateObject private var store = InventoryStore()
     var body: some Scene {
         WindowGroup {
-            ContentView()
+//            LogInView()
+//            ContentView()
+//                .environmentObject(store)
+            RootView()
+                .environmentObject(authVM)
+//                .environmentObject(inventoryStore)
         }
     }
 }

@@ -14,6 +14,14 @@
 		2B728D582E7824F200482DE0 /* FrigeKeeperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D572E7824F200482DE0 /* FrigeKeeperTests.swift */; };
 		2B728D622E7824F200482DE0 /* FrigeKeeperUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D612E7824F200482DE0 /* FrigeKeeperUITests.swift */; };
 		2B728D642E7824F200482DE0 /* FrigeKeeperUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D632E7824F200482DE0 /* FrigeKeeperUITestsLaunchTests.swift */; };
+		2B728D712E784BAC00482DE0 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D702E784BAC00482DE0 /* Item.swift */; };
+		2B728D732E784BE100482DE0 /* InventoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D722E784BE100482DE0 /* InventoryStore.swift */; };
+		2B728D752E784C2E00482DE0 /* AddItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D742E784C2E00482DE0 /* AddItemView.swift */; };
+		2B728D772E784C6200482DE0 /* ItemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D762E784C6200482DE0 /* ItemDetailView.swift */; };
+		2B728D792E788D3C00482DE0 /* LogInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D782E788D3C00482DE0 /* LogInView.swift */; };
+		2B728D7F2E78A63400482DE0 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D7E2E78A63400482DE0 /* AuthService.swift */; };
+		2B728D812E78A67300482DE0 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D802E78A67300482DE0 /* AuthViewModel.swift */; };
+		2B728D832E78A77300482DE0 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B728D822E78A77300482DE0 /* RootView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +52,14 @@
 		2B728D5D2E7824F200482DE0 /* FrigeKeeperUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FrigeKeeperUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2B728D612E7824F200482DE0 /* FrigeKeeperUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrigeKeeperUITests.swift; sourceTree = "<group>"; };
 		2B728D632E7824F200482DE0 /* FrigeKeeperUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrigeKeeperUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		2B728D702E784BAC00482DE0 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		2B728D722E784BE100482DE0 /* InventoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryStore.swift; sourceTree = "<group>"; };
+		2B728D742E784C2E00482DE0 /* AddItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddItemView.swift; sourceTree = "<group>"; };
+		2B728D762E784C6200482DE0 /* ItemDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemDetailView.swift; sourceTree = "<group>"; };
+		2B728D782E788D3C00482DE0 /* LogInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogInView.swift; sourceTree = "<group>"; };
+		2B728D7E2E78A63400482DE0 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		2B728D802E78A67300482DE0 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		2B728D822E78A77300482DE0 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -94,8 +110,11 @@
 		2B728D452E7824F100482DE0 /* FrigeKeeper */ = {
 			isa = PBXGroup;
 			children = (
+				2B728D7D2E78A5FC00482DE0 /* Services */,
+				2B728D7C2E78A5E500482DE0 /* Stores */,
+				2B728D7B2E78A13A00482DE0 /* Models */,
+				2B728D7A2E78A09E00482DE0 /* View */,
 				2B728D462E7824F100482DE0 /* FrigeKeeperApp.swift */,
-				2B728D482E7824F100482DE0 /* ContentView.swift */,
 				2B728D4A2E7824F200482DE0 /* Assets.xcassets */,
 				2B728D4C2E7824F200482DE0 /* Preview Content */,
 			);
@@ -125,6 +144,43 @@
 				2B728D632E7824F200482DE0 /* FrigeKeeperUITestsLaunchTests.swift */,
 			);
 			path = FrigeKeeperUITests;
+			sourceTree = "<group>";
+		};
+		2B728D7A2E78A09E00482DE0 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				2B728D482E7824F100482DE0 /* ContentView.swift */,
+				2B728D762E784C6200482DE0 /* ItemDetailView.swift */,
+				2B728D782E788D3C00482DE0 /* LogInView.swift */,
+				2B728D742E784C2E00482DE0 /* AddItemView.swift */,
+				2B728D822E78A77300482DE0 /* RootView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		2B728D7B2E78A13A00482DE0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2B728D702E784BAC00482DE0 /* Item.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2B728D7C2E78A5E500482DE0 /* Stores */ = {
+			isa = PBXGroup;
+			children = (
+				2B728D722E784BE100482DE0 /* InventoryStore.swift */,
+				2B728D802E78A67300482DE0 /* AuthViewModel.swift */,
+			);
+			path = Stores;
+			sourceTree = "<group>";
+		};
+		2B728D7D2E78A5FC00482DE0 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2B728D7E2E78A63400482DE0 /* AuthService.swift */,
+			);
+			path = Services;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -257,8 +313,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2B728D772E784C6200482DE0 /* ItemDetailView.swift in Sources */,
+				2B728D792E788D3C00482DE0 /* LogInView.swift in Sources */,
+				2B728D712E784BAC00482DE0 /* Item.swift in Sources */,
 				2B728D492E7824F100482DE0 /* ContentView.swift in Sources */,
+				2B728D832E78A77300482DE0 /* RootView.swift in Sources */,
+				2B728D732E784BE100482DE0 /* InventoryStore.swift in Sources */,
+				2B728D812E78A67300482DE0 /* AuthViewModel.swift in Sources */,
 				2B728D472E7824F100482DE0 /* FrigeKeeperApp.swift in Sources */,
+				2B728D752E784C2E00482DE0 /* AddItemView.swift in Sources */,
+				2B728D7F2E78A63400482DE0 /* AuthService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

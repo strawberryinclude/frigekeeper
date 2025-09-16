@@ -10,27 +10,18 @@ import XCTest
 
 final class FrigeKeeperTests: XCTestCase {
 
-    override func setUpWithError() throws {
-        // Put setup code here. This method is called before the invocation of each test method in the class.
+    func testExpiryEngineFridgeVegetable() {
+        let purchase = ISO8601DateFormatter().date(from: "2025-01-01T00:00:00Z")!
+        let d = ExpiryEngine.suggestedExpiry(category: "蔬菜", storage: .fridge, purchaseDate: purchase, openedAt: nil)
+        // 蔬菜冷藏默认 5 天（见规则），允许 ±1 天误差（时区/日历差异）
+        let days = Calendar.current.dateComponents([.day], from: purchase, to: d).day ?? 0
+        XCTAssertTrue((4...6).contains(days))
     }
 
-    override func tearDownWithError() throws {
-        // Put teardown code here. This method is called after the invocation of each test method in the class.
+    func testNearExpired() {
+        let now = Date()
+        let item = Item(name: "牛奶", category: "乳制品", quantity: 1, unit: "盒", storage: .fridge, purchaseDate: now, openedAt: nil, expiryDate: Calendar.current.date(byAdding: .day, value: 1, to: now)!)
+        XCTAssertTrue(item.isNearExpired(now: now))
     }
-
-    func testExample() throws {
-        // This is an example of a functional test case.
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
-        // Any test you write for XCTest can be annotated as throws and async.
-        // Mark your test throws to produce an unexpected failure when your test encounters an uncaught error.
-        // Mark your test async to allow awaiting for asynchronous code to complete. Check the results with assertions afterwards.
-    }
-
-    func testPerformanceExample() throws {
-        // This is an example of a performance test case.
-        self.measure {
-            // Put the code you want to measure the time of here.
-        }
-    }
-
 }
+
